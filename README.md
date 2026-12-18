@@ -1,16 +1,6 @@
-```text
-               /|      ##### #   # ##### ####    ##### #####
-              / |      #     #   #   #   #   #     #     #  
-             /  |      #     #   #   #   #   #     #     #  
-            /___|       #### #####   #   ####      #     #  
-               ||          # #   #   #   #         #     #  
-          ____/||\____       # #   #   #   #         #     #  
-         /____________\   ##### #   # ##### #       #####   #  
-           ~~~~~~~~~~~~   
 
-                          REVIEW  /  FIX  /  VERIFY
-               ENGINEERING GUIDANCE FOR AI-BUILT APPLICATIONS
-```
+  <img width="735" height="330" alt="cropped" src="https://github.com/user-attachments/assets/6e6a898e-edd9-4844-8318-46709aa71574" />
+
 
 # Ship It
 
